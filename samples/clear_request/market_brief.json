@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-14T12:43:43.705360+00:00",
+  "request": {
+    "role": "Python Developer",
+    "location": "Delhi",
+    "seniority": "Entry-level",
+    "work_mode": "remote",
+    "currency": "INR",
+    "target_postings": 15,
+    "date_range_days": 30,
+    "details": "no"
+  },
+  "market_metrics": {
+    "total_postings": 15,
+    "employer_count": 13,
+    "top_employers": [
+      {
+        "company": "Weekday AI",
+        "posting_count": 2
+      },
+      {
+        "company": "AgileEngine",
+        "posting_count": 2
+      },
+      {
+        "company": "Athena Infonomics",
+        "posting_count": 1
+      },
+      {
+        "company": "Mistral",
+        "posting_count": 1
+      },
+      {
+        "company": "SpaceX",
+        "posting_count": 1
+      },
+      {
+        "company": "Encardio Rite Electronics Pvt. Ltd",
+        "posting_count": 1
+      },
+      {
+        "company": "IBM",
+        "posting_count": 1
+      },
+      {
+        "company": "SecNinjaz Technologies LLP",
+        "posting_count": 1
+      },
+      {
+        "company": "Iassess Consultants",
+        "posting_count": 1
+      },
+      {
+        "company": "KaptureCX",
+        "posting_count": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Python",
+        "posting_count": 2
+      },
+      {
+        "skill": "AWS",
+        "posting_count": 2
+      },
+      {
+        "skill": "SQL",
+        "posting_count": 2
+      },
+      {
+        "skill": "Git",
+        "posting_count": 1
+      },
+      {
+        "skill": "Generative AI",
+        "posting_count": 1
+      },
+      {
+        "skill": "Communication",
+        "posting_count": 1
+      }
+    ],
+    "recency": {
+      "last_7_days": 9,
+      "last_30_days": 6,
+      "older_than_30_days": 0,
+      "unknown_date": 0
+    },
+    "salary": {
+      "disclosed_postings": 2,
+      "disclosure_rate_percent": 13.33,
+      "comparable_salary_groups": {},
+      "comparable_salary_postings": 0,
+      "salary_limitation": "Salary statistics include only postings with valid minimum and maximum values, a known currency, and a known pay period. Other disclosed salaries are excluded from median calculations."
+    },
+    "analysis_method": "Deterministic aggregation over collected unique postings. Skill counts represent postings mentioning each skill, not the number of mentions."
+  },
+  "market_brief": {
+    "summary": "A analysis of entry-level remote Python Developer roles in Delhi reveals a limited sample of 15 postings across 13 employers over the last 30 days. Only two postings disclosed salary details, resulting in a low disclosure rate of 13.33 percent. Due to the small dataset, evidence is limited and prevents strong market conclusions.",
+    "insights": [
+      {
+        "finding": "Salary disclosure is extremely low for entry-level remote Python Developer roles in Delhi.",
+        "confidence": "High",
+        "postings_count": 2,
+        "evidence": "Out of 15 total postings, only 2 disclosed salary details, representing a 13.33 percent disclosure rate."
+      },
+      {
+        "finding": "Top mentioned technical skills include Python, AWS, and SQL.",
+        "confidence": "Medium",
+        "postings_count": 2,
+        "evidence": "Python, AWS, and SQL each appeared in 2 postings out of the 15 analysed."
+      }
+    ],
+    "recommendations": {
+      "suggested_title": "Python Developer",
+      "salary_band": null,
+      "currency": "INR",
+      "pay_period": null,
+      "top_skills": [
+        "Python",
+        "AWS",
+        "SQL",
+        "Git",
+        "Generative AI",
+        "Communication"
+      ]
+    },
+    "hiring_outlook": "Hard to fill",
+    "hiring_outlook_reason": "The evidence is limited with only 15 postings analysed, and the very low salary disclosure rate of 13.33 percent creates high uncertainty for applicants and employers alike.",
+    "run_notes": {
+      "questions_asked": [],
+      "answers_given": {},
+      "postings_analysed": 15,
+      "assumptions": []
+    }
+  },
+  "execution": {
+    "search_attempts": 1,
+    "total_api_calls": 3,
+    "search_queries": [
+      "entry level remote Python Developer",
+      "Python Developer",
+      "Python"
+    ],
+    "search_errors": [],
+    "postings_analysed": 15,
+    "has_enough_postings": true,
+    "general_errors": []
+  }
+}

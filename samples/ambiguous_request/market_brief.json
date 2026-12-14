@@ -1,0 +1,205 @@
+{
+  "generated_at": "2026-12-14T12:45:17.755286+00:00",
+  "request": {
+    "role": "Software Developer",
+    "location": "Delhi",
+    "seniority": "Entry-level",
+    "work_mode": "remote",
+    "currency": "INR",
+    "target_postings": 40,
+    "date_range_days": 49,
+    "details": "no"
+  },
+  "market_metrics": {
+    "total_postings": 28,
+    "employer_count": 23,
+    "top_employers": [
+      {
+        "company": "AgileEngine",
+        "posting_count": 3
+      },
+      {
+        "company": "ERM",
+        "posting_count": 2
+      },
+      {
+        "company": "Hudle",
+        "posting_count": 2
+      },
+      {
+        "company": "SpaceX",
+        "posting_count": 2
+      },
+      {
+        "company": "Sequoia Connect",
+        "posting_count": 1
+      },
+      {
+        "company": "Arting Digital Private Limited",
+        "posting_count": 1
+      },
+      {
+        "company": "Kuoni Tumlare",
+        "posting_count": 1
+      },
+      {
+        "company": "Kroll",
+        "posting_count": 1
+      },
+      {
+        "company": "Spark Eighteen",
+        "posting_count": 1
+      },
+      {
+        "company": "SecNinjaz Technologies LLP",
+        "posting_count": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Java",
+        "posting_count": 5
+      },
+      {
+        "skill": "Next.js",
+        "posting_count": 5
+      },
+      {
+        "skill": "React",
+        "posting_count": 4
+      },
+      {
+        "skill": "Angular",
+        "posting_count": 3
+      },
+      {
+        "skill": "Agile",
+        "posting_count": 2
+      },
+      {
+        "skill": "REST APIs",
+        "posting_count": 2
+      },
+      {
+        "skill": "Spring Boot",
+        "posting_count": 2
+      },
+      {
+        "skill": "SQL",
+        "posting_count": 2
+      },
+      {
+        "skill": "Machine Learning",
+        "posting_count": 1
+      },
+      {
+        "skill": "Docker",
+        "posting_count": 1
+      },
+      {
+        "skill": "TypeScript",
+        "posting_count": 1
+      },
+      {
+        "skill": ".NET",
+        "posting_count": 1
+      },
+      {
+        "skill": "Data Analysis",
+        "posting_count": 1
+      },
+      {
+        "skill": "Problem Solving",
+        "posting_count": 1
+      },
+      {
+        "skill": "PostgreSQL",
+        "posting_count": 1
+      },
+      {
+        "skill": "JavaScript",
+        "posting_count": 1
+      },
+      {
+        "skill": "Python",
+        "posting_count": 1
+      }
+    ],
+    "recency": {
+      "last_7_days": 13,
+      "last_30_days": 12,
+      "older_than_30_days": 3,
+      "unknown_date": 0
+    },
+    "salary": {
+      "disclosed_postings": 4,
+      "disclosure_rate_percent": 14.29,
+      "comparable_salary_groups": {},
+      "comparable_salary_postings": 0,
+      "salary_limitation": "Salary statistics include only postings with valid minimum and maximum values, a known currency, and a known pay period. Other disclosed salaries are excluded from median calculations."
+    },
+    "analysis_method": "Deterministic aggregation over collected unique postings. Skill counts represent postings mentioning each skill, not the number of mentions."
+  },
+  "market_brief": {
+    "summary": "Analysis of the entry-level remote Software Developer market in Delhi reveals 28 total postings across 23 employers over 49 days. Java and Next.js are the most frequently mentioned skills, while salary disclosure is limited at 14.29 percent.",
+    "insights": [
+      {
+        "finding": "Java and Next.js lead the skill mentions in job postings.",
+        "confidence": "High",
+        "postings_count": 5,
+        "evidence": "Skill metrics indicate Java and Next.js appear in 5 postings each."
+      },
+      {
+        "finding": "Salary data disclosure is limited, covering only a small portion of listings.",
+        "confidence": "High",
+        "postings_count": 4,
+        "evidence": "Out of 28 postings, only 4 disclosed salary, resulting in a 14.29 percent disclosure rate."
+      }
+    ],
+    "recommendations": {
+      "suggested_title": "Software Developer",
+      "salary_band": null,
+      "currency": "INR",
+      "pay_period": null,
+      "top_skills": [
+        "Java",
+        "Next.js",
+        "React",
+        "Angular"
+      ]
+    },
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_reason": "The market shows 28 postings from 23 employers indicating distributed demand, but limited salary disclosure and low comparable salary statistics constrain strong market conclusions.",
+    "run_notes": {
+      "questions_asked": [
+        "Which engineering or professional specialization are you hiring for?"
+      ],
+      "answers_given": {
+        "role_specialization": "Software Developer"
+      },
+      "postings_analysed": 28,
+      "assumptions": [
+        "Related job title variations were used to broaden the search because the initial results were insufficient.",
+        "Related job title variations were used to broaden the search because the initial results were insufficient."
+      ]
+    }
+  },
+  "execution": {
+    "search_attempts": 3,
+    "total_api_calls": 8,
+    "search_queries": [
+      "Entry-level remote Software Developer",
+      "Software Developer",
+      "Software Engineer remote entry-level",
+      "Software Developer",
+      "Full Stack Developer",
+      "entry level remote Software Developer",
+      "Software Engineer remote",
+      "Full Stack Developer"
+    ],
+    "search_errors": [],
+    "postings_analysed": 28,
+    "has_enough_postings": false,
+    "general_errors": []
+  }
+}
