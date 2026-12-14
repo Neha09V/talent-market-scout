@@ -1,5 +1,6 @@
 
 import json
+import os
 import uuid
 from datetime import datetime
 from pathlib import Path
@@ -14,6 +15,18 @@ if str(PROJECT_ROOT) not in sys.path:
 
 import streamlit as st
 from langgraph.types import Command
+try:
+    for key in [
+        "ADZUNA_APP_ID",
+        "ADZUNA_APP_KEY",
+        "ADZUNA_COUNTRY",
+        "GOOGLE_API_KEY",
+        "GOOGLE_MODEL",
+    ]:
+        if key in st.secrets:
+            os.environ[key] = str(st.secrets[key])
+except Exception:
+    pass
 
 from app.agent.graph import graph
 from app.agent.state import create_initial_state
@@ -264,7 +277,7 @@ def reset_application():
         st.session_state[key] = defaults[key]
 
 
-def make_config():
+def make_config() -> RunnableConfig:
     return {
         "configurable": {
             "thread_id": f"talent-scout-{uuid.uuid4().hex}"
@@ -335,13 +348,17 @@ def execute_initial_request(request_data):
 def resume_after_clarification(answers):
     """Resume the same interrupted LangGraph execution."""
 
+    config = cast(
+        RunnableConfig,
+        st.session_state.thread_config,
+    )
+
     result = graph.invoke(
         Command(resume=answers),
-        config=st.session_state.thread_config,
+        config=config,
     )
 
     show_execution_result(result)
-
 
 # --------------------------------------------------
 # HEADER

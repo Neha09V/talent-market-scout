@@ -6,7 +6,7 @@ from typing import Any
 from app.agent.state import TalentScoutState
 from app.agent.job_discovery import discover_jobs_with_llm
 from app.services.deduplication import deduplicate_postings
-
+from app.schemas.search import SearchPlan
 logger = logging.getLogger(__name__)
 
 MIN_POSTINGS_THRESHOLD = 20
@@ -74,6 +74,8 @@ def fetch_postings(state: TalentScoutState) -> dict:
     """
 
     plan = state.get("search_plan")
+    if isinstance(plan, dict):
+                plan = SearchPlan.model_validate(plan)
     request = state.get("request")
 
     if not plan or not request:

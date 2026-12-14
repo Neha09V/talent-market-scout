@@ -80,7 +80,8 @@ def build_graph():
 
     serde = JsonPlusSerializer(
     allowed_msgpack_modules=[
-        ("app.schemas.request", "HiringRequest")
+        ("app.schemas.request", "HiringRequest"),
+        ("app.schemas.search", "SearchPlan"),
     ]
 )
     checkpointer = MemorySaver(serde=serde)
